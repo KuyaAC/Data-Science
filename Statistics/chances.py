@@ -66,6 +66,9 @@ np.random.seed(24)
 sample_with_replacement = amir_deals.sample(5, replace = True)
 print(sample_with_replacement)
 
+#Probability Distribution:
+
+
 
 
 
