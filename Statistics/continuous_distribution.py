@@ -12,3 +12,11 @@ uniform.cdf(7, 0, 12)
 1 - uniform.cdf(7, 0, 12)
 #Output: 0.41666
 
+
+P(4 <= wait time <= 7 ) = uniform.cdf(7, 0, 12) - uniform.cdf(4, 0, 12)
+P(0 <= wait time <= 12) = uniform.cdf(12, 0, 12) - uniform.cdf(0, 0, 12)
+
+#Generationg random numbers from a uniform distribution:
+#Generate 10 random numbers from a uniform distribution between 0 and 12:
+from scipy.stats import uniform
+uniform.rvs(0, 12, size = 10)
