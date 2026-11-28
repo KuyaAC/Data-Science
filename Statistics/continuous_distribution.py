@@ -20,3 +20,15 @@ P(0 <= wait time <= 12) = uniform.cdf(12, 0, 12) - uniform.cdf(0, 0, 12)
 #Generate 10 random numbers from a uniform distribution between 0 and 12:
 from scipy.stats import uniform
 uniform.rvs(0, 12, size = 10)
+
+#Challenge 1:
+# Min and max wait times for back-up that happens every 30 min
+min_time = 0
+max_time = 30
+
+# Import uniform from scipy.stats
+from scipy.stats import uniform
+
+# Calculate probability of waiting less than 5 mins
+prob_less_than_5 = uniform.cdf(5, 0, 30)
+print(prob_less_than_5)
