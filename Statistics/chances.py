@@ -73,6 +73,9 @@ print(sample_with_replacement)
 #Probability = area
 P (die roll) <= 2 = 1/3 (1/6 + 1/6)
 
+#Challenge 1:
+
+
 
 
 
