@@ -67,7 +67,11 @@ sample_with_replacement = amir_deals.sample(5, replace = True)
 print(sample_with_replacement)
 
 #Probability Distribution:
+#Describe the probability of each possible outcome in a scenario.
+#Expected Value: Mean of a probability distribution:
 
+#Probability = area
+P (die roll) <= 2 = 1/3 (1/6 + 1/6)
 
 
 
