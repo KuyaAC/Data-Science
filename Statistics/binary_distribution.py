@@ -21,3 +21,27 @@ binom.rvs(8, 0.5, size=1)
 #Flip 3 coins with 25% chance of success 10 times
 binom.rvs(3, 0.25, size=10)
 
+#What is the probability of  getting 7 heads?
+#P(heads = 7)
+#binom.pmf(num_heads, num_trials, prob_success)
+binom.pmf(7, 10, 0.5)
+#output: 0.1171875
+
+#What is the probability of  getting 7 heads or less?
+#P(heads <= 7)
+#binom.cdf(num_heads, num_trials, prob_success)
+binom.cdf(7, 10, 0.5)
+#output: 0.9453125
+
+#What is the probability of  getting 7 heads or more?
+#P(heads >= 7)
+#1 - binom.cdf(num_heads-1, num_trials, prob_success)
+1 - binom.cdf(6, 10, 0.5)
+#output: 0.171875
+
+#Note:
+# Key differences
+# PMF values are actual probabilities for single outcomes, and they sum to 1 across all outcomes.
+# CDF values always increase (or stay flat) from 0 to 1, and it's defined for any real number, not just integer outcomes.
+
+
