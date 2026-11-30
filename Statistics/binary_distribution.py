@@ -68,5 +68,46 @@ np.random.seed(10)
 # Simulate 1 week of 3 deals
 print(binom.rvs(3, 0.3, size=1))
 
+#Challenge 3:
+# Import binom from scipy.stats
+from scipy.stats import binom
 
+# Set random seed to 10
+np.random.seed(10)
 
+# Simulate 52 weeks of 3 deals
+deals = binom.rvs(3, 0.3, size=52)
+
+# Print mean deals won per week
+print(deals.mean())
+
+#Challenge 3.2:
+# Probability of closing 3 out of 3 deals
+prob_3 = binom.pmf(3, 3, 0.30)
+
+print(prob_3)
+
+#Challenge 3.3:
+# Probability of closing <= 1 deal out of 3 deals
+prob_less_than_or_equal_1 = binom.cdf(1,3,0.30)
+
+print(prob_less_than_or_equal_1)
+
+#Challenge 3.4:
+# Probability of closing > 1 deal out of 3 deals
+prob_greater_than_1 = 1 - binom.cdf(1,3,0.30)
+
+print(prob_greater_than_1)
+
+#Challenge 4:
+# Calculate the expected number of sales out of the 3 he works on that Amir will win each week if he maintains his 30% win rate.
+won_30pct = 3 * 0.30
+print(won_30pct)
+
+# Calculate the expected number of sales out of the 3 he works on that he'll win if his win rate drops to 25%.
+won_25pct = 3 * 0.25
+print(won_25pct)
+
+# Calculate the expected number of sales out of the 3 he works on that he'll win if his win rate rises to 35%.
+won_35pct = 3 * 0.35
+print(won_35pct)
