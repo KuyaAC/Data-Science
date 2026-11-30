@@ -39,9 +39,17 @@ binom.cdf(7, 10, 0.5)
 1 - binom.cdf(6, 10, 0.5)
 #output: 0.171875
 
-#Note:
-# Key differences
+#Note: Key differences
 # PMF values are actual probabilities for single outcomes, and they sum to 1 across all outcomes.
 # CDF values always increase (or stay flat) from 0 to 1, and it's defined for any real number, not just integer outcomes.
 
+#Challenge 1:
+# Import binom from scipy.stats
+from scipy.stats import binom
+
+# Set random seed to 10
+np.random.seed(10)
+
+# Simulate 1 deal worked on by Amir, who wins 30% of the deals he works on.
+print(binom.rvs(1, 0.3, size=1))
 
