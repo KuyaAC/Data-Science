@@ -43,6 +43,11 @@ binom.cdf(7, 10, 0.5)
 # PMF values are actual probabilities for single outcomes, and they sum to 1 across all outcomes.
 # CDF values always increase (or stay flat) from 0 to 1, and it's defined for any real number, not just integer outcomes.
 
+# Assume that Amir usually works on 3 deals per week, and overall, 
+# he wins 30% of deals he works on. Each deal has a binary outcome: 
+# it's either lost, or won, so you can model his sales deals with a 
+# binomial distribution. 
+
 #Challenge 1:
 # Import binom from scipy.stats
 from scipy.stats import binom
@@ -52,4 +57,16 @@ np.random.seed(10)
 
 # Simulate 1 deal worked on by Amir, who wins 30% of the deals he works on.
 print(binom.rvs(1, 0.3, size=1))
+
+#Challenge 2:
+# Import binom from scipy.stats
+from scipy.stats import binom
+
+# Set random seed to 10
+np.random.seed(10)
+
+# Simulate 1 week of 3 deals
+print(binom.rvs(3, 0.3, size=1))
+
+
 
