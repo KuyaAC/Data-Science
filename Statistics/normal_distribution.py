@@ -32,3 +32,14 @@ norm.rvs(161,7,size=10) # array([163., 161. , 157. , 163. , 155. , 160....)
 # Histogram of amount with 10 bins and show plot
 amir_deals['amount'].hist(bins=10)
 plt.show()
+
+# Context: Since each deal Amir worked on (both won and lost) was different, 
+# each was worth a different amount of money. These values are stored in the 
+# amount column of amir_deals and follow a normal distribution with a mean 
+# of 5000 dollars and a standard deviation of 2000 dollars. 
+
+#Challenge 2:
+#What's the probability of Amir closing a deal worth less than $7500?
+# Probability of deal < 7500
+prob_less_7500 = norm.cdf(7500, 5000, 2000)
+print(prob_less_7500) # 0.8906519641720327
