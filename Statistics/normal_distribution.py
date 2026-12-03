@@ -58,3 +58,21 @@ print(prob_3000_to_7000) # 0.6826894921370859
 # Calculate amount that 25% of deals will be less than
 pct_25 = norm.ppf(0.25, 5000, 2000)
 print(pct_25) # 3535.533905932738
+
+# The company's financial analyst is predicting that next quarter, 
+# the worth of each sale will increase by 20% and the volatility, 
+# or standard deviation, of each sale's worth will increase by 30%. 
+
+# Challenge 6:
+# Calculate new average amount
+new_mean = 5000 + (5000*0.20)
+
+# Calculate new standard deviation
+new_sd = 2000 + (2000*0.30)
+
+# Simulate 36 new sales
+new_sales = norm.rvs(new_mean, new_sd, size=36)
+
+# Create histogram and show
+plt.hist(new_sales)
+plt.show()
