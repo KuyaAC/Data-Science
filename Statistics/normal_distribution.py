@@ -39,7 +39,12 @@ plt.show()
 # of 5000 dollars and a standard deviation of 2000 dollars. 
 
 #Challenge 2:
-#What's the probability of Amir closing a deal worth less than $7500?
+# What's the probability of Amir closing a deal worth less than $7500?
 # Probability of deal < 7500
 prob_less_7500 = norm.cdf(7500, 5000, 2000)
 print(prob_less_7500) # 0.8906519641720327
+
+#Challenge 3:
+# What's the probability of Amir closing a deal worth more than $1000?
+prob_more_1000 = 1 - norm.cdf(1000, 5000, 2000)
+print(prob_more_1000) # 0.9999997133484281
