@@ -48,3 +48,13 @@ print(prob_less_7500) # 0.8906519641720327
 # What's the probability of Amir closing a deal worth more than $1000?
 prob_more_1000 = 1 - norm.cdf(1000, 5000, 2000)
 print(prob_more_1000) # 0.9999997133484281
+
+#Challenge 4:
+# Probability of deal between 3000 and 7000?
+prob_3000_to_7000 = norm.cdf(7000, 5000, 2000) - norm.cdf(3000, 5000, 2000)
+print(prob_3000_to_7000) # 0.6826894921370859
+
+#Challenge 5:
+# Calculate amount that 25% of deals will be less than
+pct_25 = norm.ppf(0.25, 5000, 2000)
+print(pct_25) # 3535.533905932738
