@@ -23,3 +23,12 @@ norm.ppf(0.90,161,7) # 169.526158450
 1 - norm.ppf(0.90,161,7) # 52.47384154999999
 #or
 norm.ppf((1-0.90),161,7) # 52.47384154999999
+
+#Generating random numbers from a normal distribution
+# Syntax: norm.rvs(loc=mean, scale=standard_deviation, size=number_of_random_numbers)
+norm.rvs(161,7,size=10) # array([163., 161. , 157. , 163. , 155. , 160....)
+
+#Challenge 1:
+# Histogram of amount with 10 bins and show plot
+amir_deals['amount'].hist(bins=10)
+plt.show()
