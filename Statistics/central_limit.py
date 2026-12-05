@@ -18,3 +18,7 @@ plt.hist(sample_means, bins=10)
 # becomes closer to a normal distribution as the sample size increases, 
 # regardless of the population's distribution.
 
+#Challenge 1:
+# Create a histogram of num_users and show
+amir_deals['num_users'].hist()
+plt.show()
