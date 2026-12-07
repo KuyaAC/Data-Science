@@ -14,4 +14,20 @@
 # What is the P(# adoptions in a week = 5)?
 from scipy.stats import poisson
 poisson.pmf(5, 8)
+# Output: 0.0915781944436709
+
+# Probability of a range of values:
+# What is the P(# adoptions in a week <= 5)?
+poisson.cdf(5, 8)
+# Output: 0.1911532892460434
+
+# What is the P(# adoptions in a week >= 5)?
+1 - poisson.cdf(5, 8)
+# Output: 0.8088467107539566
+
+# Sampling from a poisson distribution:
+# Sample 10 values from a poisson distribution with λ = 8
+from scipy.stats import poisson
+poisson.rvs(8, size=10)
+#output: array([ 7,  9,  6,  8, 10,  5, 11,  8, 12,  4])
 
