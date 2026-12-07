@@ -31,3 +31,13 @@ from scipy.stats import poisson
 poisson.rvs(8, size=10)
 #output: array([ 7,  9,  6,  8, 10,  5, 11,  8, 12,  4])
 
+
+# Challenge 1:
+# Import poisson from scipy.stats
+from scipy.stats import poisson
+
+# Probability of 5 responses
+prob_5 = poisson.pmf(5, 4)
+
+print(prob_5)
+
