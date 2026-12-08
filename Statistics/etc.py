@@ -40,6 +40,13 @@ expon.cdf(4, scale=2) - expon.cdf(1, scale=2)  # P(1 < X < 4)
 # Variable whose logarithm is normally distributed.
 # Example: length of chess games, stock prices, income distribution.
 
+
+
+# Context for the challege:
+# To further evaluate Amir's performance, you want to know how much time 
+# it takes him to respond to a lead after he opens it. On average, 
+# he responds to 1 request every 2.5 hours.
+
 # Challenge 1:
 # Import expon from scipy.stats
 from scipy.stats import expon
@@ -48,7 +55,11 @@ from scipy.stats import expon
 print(expon.cdf(1, scale=2.5))
 
 # Challenge 2:
+# Import expon from scipy.stats
+from scipy.stats import expon
 
+# Print probability response takes > 4 hours
+print(1 - expon.cdf(4, scale=2.5))
 
 
 
