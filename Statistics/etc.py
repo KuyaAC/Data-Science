@@ -23,3 +23,7 @@ from scipy.stats import expon
 1 - expon.cdf(4, scale=2)  # P(X > 4
 # Output: 0.1353352832366127
 
+# P(wait time between 1 and 4 minutes) = P(1 < X < 4)
+from scipy.stats import expon
+expon.cdf(4, scale=2) - expon.cdf(1, scale=2)  # P(1 < X < 4)
+# Output: 0.3934693402873666
