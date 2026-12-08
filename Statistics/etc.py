@@ -27,3 +27,30 @@ from scipy.stats import expon
 from scipy.stats import expon
 expon.cdf(4, scale=2) - expon.cdf(1, scale=2)  # P(1 < X < 4)
 # Output: 0.3934693402873666
+
+
+# Student t-distribution (continuous distribution)
+# Similar to normal distribution, but with heavier tails. Used when sample size is small and population standard deviation is unknown.
+# Has a degrees of freedom parameter (df) that affects the shape of the distribution.
+# lower df = heavier tails, higher df = closer to normal distribution.
+# higher df = closer to normal distribution.
+
+
+# Log normal distribution
+# Variable whose logarithm is normally distributed.
+# Example: length of chess games, stock prices, income distribution.
+
+# Challenge 1:
+# Import expon from scipy.stats
+from scipy.stats import expon
+
+# Print probability response takes < 1 hour
+print(expon.cdf(1, scale=2.5))
+
+# Challenge 2:
+
+
+
+
+
+
